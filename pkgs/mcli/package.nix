@@ -21,7 +21,9 @@
         sha256 = "5473c4b39a31dd66478f5c44686a09f3e9e37861a30f1faf18564fbe66118387";
       };
     }
-    .${stdenvNoCC.hostPlatform.system};
+    .${
+      stdenvNoCC.hostPlatform.system
+    };
 in
   stdenvNoCC.mkDerivation {
     pname = "mcli";
